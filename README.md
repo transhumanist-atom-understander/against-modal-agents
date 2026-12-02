@@ -85,12 +85,12 @@ The conclusion is that $Y_1$ or $Y_2$ is going to return 3.
 Something that has bothered me about modal combat: should it really count against me if I can't achieve mutual cooperation with FairBot?
 
 FairBot searches for proofs in PA.
-What if I do achieve mutual cooperation with a FairBot searching for proofs in PA+1?
+What if I do achieve mutual cooperation with a variant of FairBot that searches for proofs in PA+1?
 When I play defect-defect with the PA FairBot, I don't [regret my rationality](https://www.lesswrong.com/posts/6ddcsdA2c2XpNpE5x/newcomb-s-problem-and-regret-of-rationality), I regret the FairBot's limitations.
 
 Maybe you can say the same here.
-I tried adapting the previous theorem for searches in PA+1.
-This is what it would look like, but it's _not_ a theorem:
+I considered the case where $Y_1$ and $Y_2$ search in PA+1.
+To make the same argument, we would have to prove this, but it's _not_ a theorem:
 
 $$\frac{\begin{gathered}\Box(\Box \bot \rightarrow (P \leftrightarrow Q)) \\ \lnot \Box \bot \end{gathered}}{\lnot (\Box (\lnot \Box \bot \rightarrow P) \land \Box (\lnot \Box \bot \rightarrow \lnot Q))}$$
 
