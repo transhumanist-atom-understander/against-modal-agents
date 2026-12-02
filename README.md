@@ -41,7 +41,7 @@ Again, if PA is inconsistent, we always take the first action in the chain.
 
 I need a name for this action you take, conditional on the inconsistency of PA.
 Not "default action", since we use that term for a FairBot's defection, or more generally what modal UDT does when it doesn't find any of the proofs it's looking for.
-How about "first action"?
+How about "first action".
 
 ## What's wrong with first actions
 
