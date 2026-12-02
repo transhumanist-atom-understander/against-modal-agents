@@ -96,7 +96,7 @@ $$\frac{\begin{gathered}\Box(\Box \bot \rightarrow (P \leftrightarrow Q)) \\ \ln
 
 But then how do FairBots cooperate with each other with their weak proof systems?
 They don't need consistency assumptions, because the first action of the other FairBot is cooperation.
-So if they can prove under consistency that the opponent cooperates back, then they can also prove it unconditionally.
+So if they can prove under consistency that the opponent other FairBot cooperates, then they can also prove it unconditionally.
 
 So can we do without first actions?
 More on that later.
