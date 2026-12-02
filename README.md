@@ -14,7 +14,8 @@ Now at least I have a demonstration in hand that it's a problem.
 
 ## Modal agents
 
-The tournament included a CooperateBot which always cooperates, and a DefectBot which always defects, and various "modal agents" of the form:
+The tournament included a CooperateBot which always cooperates, and a DefectBot which always defects, and various modal agents.
+A modal agent $X$ takes an opponent $Y$ as an argument, and decides whether to cooperate ($X(Y)=C$) or defect ($X(Y)=D$) based on a proof search of this form:
 
 ```
 def X(Y):
