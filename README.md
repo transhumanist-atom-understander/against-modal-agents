@@ -86,7 +86,7 @@ Something that has bothered me about modal combat: should it really count agains
 
 FairBot searches for proofs in PA.
 What if I do achieve mutual cooperation with a FairBot searching for proofs in PA+1?
-When I play defect-defect with the PA FairBot, I don't [regret my rationality](https://www.lesswrong.com/posts/6ddcsdA2c2XpNpE5x/newcomb-s-problem-and-regret-of-rationality), I regret FairBot's limitations.
+When I play defect-defect with the PA FairBot, I don't [regret my rationality](https://www.lesswrong.com/posts/6ddcsdA2c2XpNpE5x/newcomb-s-problem-and-regret-of-rationality), I regret the FairBot's limitations.
 
 Maybe you can say the same here.
 I tried adapting the previous theorem for searches in PA+1.
@@ -96,7 +96,7 @@ $$\frac{\begin{gathered}\Box(\Box \bot \rightarrow (P \leftrightarrow Q)) \\ \ln
 
 But then how do FairBots cooperate with each other with their weak proof systems?
 They don't need consistency assumptions, because the first action of the other FairBot is cooperation.
-So if they can prove under consistency that the opponent cooperates back, then they can also prove it from inconsistency.
+So if they can prove under consistency that the opponent cooperates back, then they can also prove it unconditionally.
 
 So can we do without first actions?
 More on that later.
