@@ -29,17 +29,19 @@ For FairBot, "I should cooperate" is "my opponent cooperates with me", that is, 
 For PrudentBot it's "my opponent cooperates with me, and if PA is consistent, my opponent defects on DefectBot".
 
 Using this implementation would require terminating the loop at sufficiently long proofs, or we would never get to the defection branch.
-For the tournament, there was no such cutoff but matches were decided using provability logic, so we can bypass the loop if we can prove it never terminates.
+For the tournament, there was no such cutoff.
+Instead, matches were decided using provability logic.
+Effectively, we bypass the loop if we can prove it never terminates.
 
 That seems weird, but let's not worry about it.
-I want to focus on another property, one that may seem innocent at first.
+I want to focus on another property, one that may seem innocent at first:
 If PA is inconsistent, a modal agent cooperates.
 
 [Modal agents were generalized to a decision theory called modal UDT](https://www.alignmentforum.org/posts/5bd75cc58225bf0670374ed6/an-implementation-of-modal-udt).
-Modal UDT uses a chain of these loops: "if there's a proof do this, otherwise..."
-Again, if PA is inconsistent, we always take the first action in the chain.
+Modal UDT uses a chain of these loops: "if there's a proof, do this, otherwise..."
+If PA is inconsistent, we always take the first action in the chain.
 
-I need a name for this action you take, conditional on the inconsistency of PA.
+I need a name for the action you take if PA is inconsistent.
 Not "default action", since we use that term for a FairBot's defection, or more generally what modal UDT does when it doesn't find any of the proofs it's looking for.
 How about "first action".
 
@@ -58,7 +60,8 @@ $Y_1(X)=1$ if it can prove that $X(Y_1)=1$, 3 otherwise.
 $Y_2(X)=2$ if it can prove that $X(Y_2)=2$, 3 otherwise.
 
 This seemed easy to me.
-We just need a bot such that $X(Y_1)=1$ and $X(Y_2)=2$?
+We just need a bot such that $X(Y_1)=1$ and $X(Y_2)=2$.
+Right?
 
 But for a bot with a first action, whether it's 1 or 2, these cannot both be provable.
 We can see that with this theorem of provability logic:
@@ -66,18 +69,21 @@ We can see that with this theorem of provability logic:
 $$\frac{\begin{gathered}\Box(\Box \bot \rightarrow (P \leftrightarrow Q)) \\ \lnot \Box \bot \end{gathered}}{\lnot (\Box P \land \Box \lnot Q)}$$
 
 I'm writing the premises above the line, the conclusion below.
-What I mean is that GL derives that the premises imply the conclusion, as a material conditional.
+What I mean is that GL derives a material conditional, with the conjunction of the premises as the andecedent, and the conclusion as the consequent.
 
 Interpret $P$ as $X(Y_1)=1$, and $Q$ as $X(Y_2)=1$.
 $\Box P$, then, is the condition for $Y_1(X)=1$.
 $\lnot Q$ means $X(Y_2)=2$, so $\Box \lnot Q$ is the condition for $Y_2(X)=2$.
 
 The first premise says that either 1 or 2 is the first action.
+More precisely, that there is some first action characteristic to the bot, which is the same in both matches.
+
 The conclusion is that $Y_1$ or $Y_2$ is going to return 3.
 
 ## Is it a fair game?
 
-Something that has bothered me about modal combat is I'm not sure it should count against me if I can't achieve mutual cooperation with FairBot.
+Something that has bothered me about modal combat: should it really count against me if I can't achieve mutual cooperation with FairBot?
+
 FairBot searches for proofs in PA.
 What if I do achieve mutual cooperation with a FairBot searching for proofs in PA+1?
 When I play defect-defect with the PA FairBot, I don't [regret my rationality](https://www.lesswrong.com/posts/6ddcsdA2c2XpNpE5x/newcomb-s-problem-and-regret-of-rationality), I regret FairBot's limitations.
@@ -89,5 +95,5 @@ This is what it would look like, but it's _not_ a theorem:
 $$\frac{\begin{gathered}\Box(\Box \bot \rightarrow (P \leftrightarrow Q)) \\ \lnot \Box \bot \end{gathered}}{\lnot (\Box (\lnot \Box \bot \rightarrow P) \land \Box (\lnot \Box \bot \rightarrow \lnot Q))}$$
 
 But then how do FairBots cooperate with each other with their weak proof systems?
-It makes sense because their first action is cooperation.
-A FairBot cannot rule out an inconsistency in PA, but if PA is inconsistent, the other player cooperates.
+They don't need consistency assumptions, because the first action of the other FairBot is cooperation.
+So if they can prove under consistency that the opponent cooperates back, then they can also prove it from inconsistency.
